@@ -1,13 +1,13 @@
 # Privacy Policy
 
-_Last updated: September 26, 2026_
+_Last updated: November 7, 2026_
 
-This policy covers the **iPhone app** in this repository (the Bluetooth companion app for the FNIRSI FNB58 USB power meter) and the **desktop web monitor**.
+This policy covers the **WattBench app for iPhone, iPad and Mac** (the Bluetooth companion app for the FNIRSI FNB58 USB power meter) and the **desktop web monitor** in this repository.
 
 ## What the app does with data
 
 - The app connects to your power meter over Bluetooth Low Energy and displays the voltage, current and power it reports.
-- Recordings you choose to save are stored **only on your device**, in the app's own Documents folder. You can view, export (CSV) or delete them at any time. Deleting the app deletes them. CSV exports are written to a temporary folder for the share sheet and are never uploaded by the app.
+- Recordings you choose to save are stored **only on your device**, in the app's own Documents folder. You can view, export (CSV or PDF) or delete them at any time. You can also share a whole session as a WattBench recording file; that file goes only where you send it, by AirDrop, Files, Mail or Messages, and carries no Bluetooth IDs. It does carry your meters' names, and an FNB58's name usually ends in its serial number. Deleting the app deletes them. CSV, PDF and recording exports are written to a temporary folder for the share sheet and are never uploaded by the app.
 - The identifier of the last meter you connected to, the trip counter and your settings are remembered on your device so the app can reconnect quickly and pick up where you left off.
 
 ## What we do not do
