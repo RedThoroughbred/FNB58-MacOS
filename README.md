@@ -17,7 +17,7 @@
 WattBench turns your iPhone into a wireless display and data logger for the FNIRSI FNB58 USB power
 meter. Connect over Bluetooth and watch voltage, current and power update live, record a whole
 charge cycle with the screen locked, review the curve later and export it as CSV. No account, no
-ads, no analytics, no network access — your data stays on your phone. **iPhone · iOS 17+ · $2.99.**
+ads, no analytics, no network access — your data stays on your phone. **iPhone · iOS 17+ · $1.99.**
 
 <table>
   <tr>
